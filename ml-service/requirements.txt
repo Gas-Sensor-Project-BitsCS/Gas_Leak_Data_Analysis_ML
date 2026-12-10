@@ -1,0 +1,6 @@
+joblib
+pandas
+scikit-learn
+websockets
+python-dotenv
+requests
